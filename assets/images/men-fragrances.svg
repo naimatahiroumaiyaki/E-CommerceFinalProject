@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#293b39"/>
+      <stop offset=".52" stop-color="#1b2523"/>
+      <stop offset="1" stop-color="#0d1110"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dca55b"/>
+      <stop offset=".45" stop-color="#7f4b24"/>
+      <stop offset="1" stop-color="#271a14"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#c59a58" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#c59a58" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v800H0z"/>
+  <circle cx="328" cy="340" r="310" fill="url(#light)"/>
+  <path d="M0 687c193-106 391-42 640-119v232H0Z" fill="#0b0e0d" opacity=".75"/>
+  <g fill="none" stroke="#b88d55" stroke-opacity=".65" stroke-width="5">
+    <path d="M34 675c115-147 111-286 73-422M74 536c-36-18-62-45-76-82M92 442c33-30 49-69 45-117"/>
+    <path d="M605 672c-93-112-102-222-57-355M569 511c31-23 49-54 54-94M553 433c-32-24-50-58-53-99"/>
+  </g>
+  <g fill="#71816a" opacity=".8">
+    <path d="M36 454c43-8 71 4 88 38-42 7-72-6-88-38ZM105 365c-1-42 14-69 48-82 2 41-15 68-48 82ZM548 452c-41-6-67 5-84 35 39 8 68-3 84-35ZM544 336c-9-39-1-67 29-88 11 38 1 68-29 88Z"/>
+  </g>
+  <ellipse cx="320" cy="685" rx="169" ry="29" fill="#050706" opacity=".6"/>
+  <g>
+    <path d="M268 216h104v83H268z" fill="#b58a4c" stroke="#e4c47f" stroke-width="5"/>
+    <path d="M288 296h64v32h-64z" fill="#423323"/>
+    <path d="M208 339c0-21 17-38 38-38h148c21 0 38 17 38 38v263c0 31-25 56-56 56H264c-31 0-56-25-56-56Z" fill="url(#glass)" stroke="#d9b677" stroke-width="8"/>
+    <path d="M231 367c0-12 9-21 21-21h17v253c0 17-9 27-21 27-11 0-17-10-17-27Z" fill="#fff0ca" opacity=".23"/>
+    <rect x="231" y="425" width="178" height="111" rx="3" fill="#17201d" stroke="#d7b573" stroke-width="4"/>
+    <text x="320" y="470" fill="#ead4a6" font-family="Georgia,serif" font-size="25" letter-spacing="4" text-anchor="middle">BINTA</text>
+    <text x="320" y="499" fill="#ead4a6" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.4" text-anchor="middle">CEDAR &amp; SPICE</text>
+  </g>
+</svg>

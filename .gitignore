@@ -1,0 +1,9 @@
+# Local credentials and environment files
+/config/db_cred.php
+/.env
+/.env.*
+!/.env.example
+
+# Runtime data
+/logs/*.log
+/uploads/*

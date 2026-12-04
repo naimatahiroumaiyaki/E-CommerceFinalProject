@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5d5" stop-opacity=".92"/>
+      <stop offset=".28" stop-color="#d89e4d" stop-opacity=".88"/>
+      <stop offset=".72" stop-color="#774322" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#321c15"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8dfa2"/>
+      <stop offset="1" stop-color="#9b642d"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M112 68h76v60h-76z" rx="8" fill="url(#cap)" stroke="#ffe8b1" stroke-width="4"/>
+    <path d="M128 128h44v26h-44z" fill="#b57a39" stroke="#f7d99a" stroke-width="4"/>
+    <path d="M73 151c0-14 12-25 27-25h100c15 0 27 11 27 25v183c0 20-16 36-36 36h-82c-20 0-36-16-36-36Z" fill="url(#glass)" stroke="#f4d59a" stroke-width="7"/>
+    <path d="M89 169c0-7 6-13 13-13h16v174c0 9-7 16-16 16s-13-7-13-16Z" fill="#fff6dc" fill-opacity=".26"/>
+    <rect x="88" y="221" width="124" height="91" rx="4" fill="#241711" stroke="#dfb66f" stroke-width="4"/>
+    <path d="M101 235h98M101 298h98" stroke="#d6af6b" stroke-width="2" opacity=".8"/>
+    <text x="150" y="261" fill="#f3d9a1" font-family="Georgia,serif" font-size="21" letter-spacing="3" text-anchor="middle">BINTA</text>
+    <text x="150" y="284" fill="#fff4d9" font-family="Arial,sans-serif" font-size="9" letter-spacing="2.3" text-anchor="middle">TIME TELL PERFUME</text>
+  </g>
+</svg>
