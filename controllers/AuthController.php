@@ -237,7 +237,7 @@ class AuthController
                     );
 
                     $resetUrl = APP_BASE_URL . '/views/auth/reset_password.php?token=' . rawurlencode($token);
-                    $subject = 'Reset your Binta Time Tell password';
+                    $subject = 'Reset your password';
                     $message = "We received a request to reset your password.\n\n"
                         . "Use this link within 1 hour to choose a new password:\n"
                         . $resetUrl . "\n\n"

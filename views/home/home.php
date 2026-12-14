@@ -1,16 +1,39 @@
-
+/*
+ * AI Contribution: 50%
+ * Independent Contribution: 50%
+ *
+ * AI-assisted sections:
+ * - Assistance with generating and organizing homepage HTML sections.
+ * - Guidance on dynamic PHP URLs and session-based navigation.
+ * - Assistance with image integration and responsive design.
+ * - Debugging homepage layout and styling compatibility.
+ *
+ * Independently developed:
+ * - Website branding and business information.
+ * - Selection of homepage content and fragrance collections.
+ * - Review and customization of the homepage design.
+ */
 <?php
-$pageTitle = 'Binta Time Tell Perfume | The Art of Fragrance';
+$pageTitle = 'Bintu Évora Fragrances | The Art of Fragrance';
 
-$pageDescription = 'Discover your signature scent at Binta Time Tell Perfume. Explore our fragrance collection for retail and wholesale customers.';
+$pageDescription = 'Discover your signature scent at Bintu Évora Fragrances. Explore our fragrance collection for retail and wholesale customers.';
 
 $baseUrl = defined('APP_BASE_URL')
     ? rtrim(APP_BASE_URL, '/')
     : '';
 
 $assetUrl = $baseUrl . '/assets/images';
+$brandStoryImageUrl = $assetUrl . '/bintu-evora-sunset-story.jpg?v='
+    . filemtime(__DIR__ . '/../../assets/images/bintu-evora-sunset-story.jpg');
 $catalogueUrl = $baseUrl . '/views/products/catalogue.php';
 $registerUrl = $baseUrl . '/views/auth/register.php';
+$policyUrl = $baseUrl . '/views/policies/store_policy.php';
+$wholesaleUrl = !empty($_SESSION['user_id'])
+    ? $baseUrl . '/views/auth/wholesale_application.php'
+    : $registerUrl;
+$wholesaleLabel = !empty($_SESSION['user_id'])
+    ? 'Request Wholesale Access'
+    : 'Create an Account to Apply';
 ?>
 
 <main>
@@ -18,7 +41,7 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
     <!-- =================================
          HERO: LUXURY CAMPAIGN
     ================================== -->
-    <section class="hero hero-dragon">
+    <section class="hero hero-campaign">
 
         <div class="hero-content">
 
@@ -52,7 +75,7 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
         </div>
 
         <div class="hero-caption">
-            <span>SCENT IS YOUR SIGNATURE</span>
+            <span>WHERE EVERY SCENT TELLS A STORY</span>
         </div>
 
     </section>
@@ -119,9 +142,9 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
                 </div>
 
                 <div class="category-info">
-                    <span class="section-label">THE COLLECTION</span>
-                    <h3>For Her</h3>
-                    <p>Discover captivating fragrances.</p>
+                    <span class="section-label">BROWSE THE COLLECTION</span>
+                    <h3>Find Your Fragrance</h3>
+                    <p>Explore the fragrances currently available in the store.</p>
                 </div>
 
             </a>
@@ -138,9 +161,9 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
                 </div>
 
                 <div class="category-info">
-                    <span class="section-label">THE COLLECTION</span>
-                    <h3>For Him</h3>
-                    <p>Explore confidence in every note.</p>
+                    <span class="section-label">COMPARE YOUR OPTIONS</span>
+                    <h3>Explore the Details</h3>
+                    <p>Review product descriptions, prices and stock availability.</p>
                 </div>
 
             </a>
@@ -157,9 +180,9 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
                 </div>
 
                 <div class="category-info">
-                    <span class="section-label">THE EXPERIENCE</span>
-                    <h3>Luxury Finds</h3>
-                    <p>Fragrances for unforgettable moments.</p>
+                    <span class="section-label">SHOP WITH CONFIDENCE</span>
+                    <h3>Order Your Selection</h3>
+                    <p>Choose delivery or pickup at checkout.</p>
                 </div>
 
             </a>
@@ -183,15 +206,15 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
 
         <div class="story-image">
             <img
-                src="<?= htmlspecialchars($assetUrl . '/brand-story-editorial.png', ENT_QUOTES, 'UTF-8'); ?>"
-                alt="A confident woman presenting Binta perfume against flowing bronze fabric"
+                src="<?= htmlspecialchars($brandStoryImageUrl, ENT_QUOTES, 'UTF-8'); ?>"
+                alt="Bintu Évora perfume and roses in a golden sunset campaign"
                 loading="lazy">
         </div>
 
         <div class="story-content">
 
             <span class="section-label">
-                THE BINTA EXPERIENCE
+                THE BINTU ÉVORA EXPERIENCE
             </span>
 
             <h2 class="section-title">
@@ -201,15 +224,22 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
             </h2>
 
             <p>
-                At Binta Time Tell Perfume, we believe that
-                fragrance is more than something you wear.
-                It is part of how you express yourself and
-                the impression you leave behind.
+                Bintu Évora Fragrances is a retail and wholesale perfume
+                business located at Nima Market, Accra, Ghana, serving
+                individual customers and bulk buyers.
+            </p>
+            <p>
+                Order for delivery across Ghana or collect from Nima Market.
+                Products are paid through Paystack by card or Mobile Money.
+                Customers can pay the delivery fee online or in cash on arrival.
             </p>
 
             <a href="<?= htmlspecialchars($catalogueUrl, ENT_QUOTES, 'UTF-8'); ?>"
                class="btn btn-primary">
                 Find Your Fragrance
+            </a>
+            <a href="<?= htmlspecialchars($policyUrl, ENT_QUOTES, 'UTF-8'); ?>">
+                Delivery, pickup and returns information
             </a>
 
         </div>
@@ -223,7 +253,7 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
     <section class="wholesale-section" id="wholesale">
 
         <span class="section-label">
-            MORE WAYS TO EXPERIENCE BINTA
+            MORE WAYS TO EXPERIENCE BINTU ÉVORA
         </span>
 
         <h2 class="section-title">
@@ -231,14 +261,14 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
         </h2>
 
         <p>
-            Whether you are choosing a fragrance for yourself
-            or purchasing in larger quantities, explore
-            the Binta Time Tell shopping experience.
+            Create an account and request wholesale access. After approval,
+            eligible quantity-based prices appear on qualifying products and
+            are applied at checkout.
         </p>
 
-        <a href="<?= htmlspecialchars($registerUrl, ENT_QUOTES, 'UTF-8'); ?>"
+        <a href="<?= htmlspecialchars($wholesaleUrl, ENT_QUOTES, 'UTF-8'); ?>"
            class="btn btn-primary">
-            Create Your Account
+            <?= htmlspecialchars($wholesaleLabel, ENT_QUOTES, 'UTF-8'); ?>
         </a>
 
     </section>

@@ -35,7 +35,7 @@
     <path d="M228 333c0-19 16-34 35-34h114c19 0 35 15 35 34v267c0 25-20 45-45 45H273c-25 0-45-20-45-45Z" fill="url(#glass)" stroke="#ffdfaa" stroke-width="8"/>
     <path d="M250 359c0-12 8-20 18-20h15v254c0 15-9 25-19 25s-14-10-14-25Z" fill="#fff7df" opacity=".37"/>
     <rect x="247" y="423" width="146" height="111" rx="5" fill="#4a2927" stroke="#f2d39a" stroke-width="4"/>
-    <text x="320" y="469" fill="#f7e4bc" font-family="Georgia,serif" font-size="25" letter-spacing="4" text-anchor="middle">BINTA</text>
+    <text x="320" y="469" fill="#f7e4bc" font-family="Georgia,serif" font-size="17" letter-spacing="1.5" text-anchor="middle">BINTU ÉVORA</text>
     <text x="320" y="497" fill="#f7e4bc" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.5" text-anchor="middle">ROSE &amp; AMBER</text>
   </g>
 </svg>

@@ -1,0 +1,6 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:config|database|logs|\.git)(?:/|$) - [F,NC,L]
+    RewriteRule ^(?:\.gitignore|README\.md|\.env(?:\..*)?)$ - [F,NC,L]
+    RewriteRule ^uploads/.*\.(?:php[0-9]?|phtml|phar)$ - [F,NC,L]
+</IfModule>

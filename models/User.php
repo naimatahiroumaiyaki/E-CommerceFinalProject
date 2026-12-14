@@ -1,4 +1,18 @@
-
+/*
+ * AI Contribution: 45%
+ * Independent Contribution: 55%
+ *
+ * AI-assisted sections:
+ * - Assistance with secure authentication and remember-me token handling.
+ * - Debugging password reset logic and token expiration validation.
+ * - Guidance on SQL transactions, rollback, and prepared statements.
+ * - Assistance with preventing token reuse and securing password updates.
+ *
+ * Independently developed:
+ * - User model structure and database integration.
+ * - Customer registration and account retrieval methods.
+ * - Integration with the website's authentication system.
+ */
 <?php
 
 require_once __DIR__ . '/../config/database.php';

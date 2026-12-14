@@ -1,3 +1,17 @@
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with password reset token validation using regex.
+ * - Debugging CSRF protection and secure token handling.
+ * - Assistance with conditional form display for invalid reset links.
+ *
+ * Independently developed:
+ * - Password reset form and page layout.
+ * - New password and confirmation fields.
+ * - Integration with the authentication system.
+ */
 <?php
 require_once __DIR__ . '/../../includes/session.php';
 require_once __DIR__ . '/../../includes/csrf.php';
@@ -12,15 +26,15 @@ $validToken = is_string($token) && preg_match('/^[a-f0-9]{64}$/i', $token);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Choose a New Password | Binta Time Tell Perfume</title>
+    <title>Choose a New Password | Bintu Évora Fragrances</title>
     <link rel="stylesheet"
           href="../../assets/css/style.css?v=<?= filemtime(__DIR__ . '/../../assets/css/style.css') ?>">
 </head>
 <body class="auth-page">
 <main class="auth-container">
     <a class="auth-brand" href="../../index.php">
-        BINTA
-        <span>TIME TELL PERFUME</span>
+        BINTU ÉVORA
+        <span>FRAGRANCES</span>
     </a>
 
     <?php if (!empty($_SESSION['flash_message'])): ?>

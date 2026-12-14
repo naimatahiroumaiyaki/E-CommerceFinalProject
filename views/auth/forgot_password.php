@@ -1,3 +1,16 @@
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Assistance with CSRF token generation and secure form submission.
+ * - Debugging session flash messages and HTML output escaping.
+ *
+ * Independently developed:
+ * - Password reset form and page structure.
+ * - Email input field and navigation.
+ * - Integration with the authentication system.
+ */
 <?php
 require_once __DIR__ . '/../../includes/session.php';
 require_once __DIR__ . '/../../includes/csrf.php';
@@ -10,15 +23,15 @@ $csrfToken = generateCsrfToken();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forgot Password | Binta Time Tell Perfume</title>
+    <title>Forgot Password | Bintu Évora Fragrances</title>
     <link rel="stylesheet"
           href="../../assets/css/style.css?v=<?= filemtime(__DIR__ . '/../../assets/css/style.css') ?>">
 </head>
 <body class="auth-page">
 <main class="auth-container">
     <a class="auth-brand" href="../../index.php">
-        BINTA
-        <span>TIME TELL PERFUME</span>
+        BINTU ÉVORA
+        <span>FRAGRANCES</span>
     </a>
 
     <?php if (!empty($_SESSION['flash_message'])): ?>

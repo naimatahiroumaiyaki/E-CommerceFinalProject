@@ -1,4 +1,17 @@
 
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Assistance with CSRF token generation and secure form submission.
+ * - Debugging session flash messages and HTML output escaping.
+ *
+ * Independently developed:
+ * - Registration form and page structure.
+ * - User input fields and validation.
+ * - Integration with the authentication system.
+ */
 <?php
 require_once __DIR__ . '/../../includes/session.php';
 require_once __DIR__ . '/../../includes/csrf.php';
@@ -11,7 +24,7 @@ $csrfToken = generateCsrfToken();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create Account | Binta Time Tell Perfume</title>
+    <title>Create Account | Bintu Évora Fragrances</title>
     <link rel="stylesheet"
           href="../../assets/css/style.css?v=<?= filemtime(__DIR__ . '/../../assets/css/style.css') ?>">
 </head>
@@ -19,8 +32,8 @@ $csrfToken = generateCsrfToken();
 
 <main class="auth-container">
     <a class="auth-brand" href="../../index.php">
-        BINTA
-        <span>TIME TELL PERFUME</span>
+        BINTU ÉVORA
+        <span>FRAGRANCES</span>
     </a>
 
     <?php if (!empty($_SESSION['flash_message'])): ?>
@@ -36,7 +49,7 @@ $csrfToken = generateCsrfToken();
     <?php endif; ?>
 
     <h1>Create Your Account</h1>
-    <p>Register to shop at Binta Time Tell Perfume.</p>
+    <p>Register to shop at Bintu Évora Fragrances.</p>
 
     <form action="../../controllers/auth.php" method="POST">
 

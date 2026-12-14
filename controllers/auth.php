@@ -68,7 +68,10 @@ try {
             // Generate a fresh CSRF token on the next page.
             unset($_SESSION['csrf_token']);
 
-            header('Location: ../index.php');
+            $destination = ($_SESSION['user_role'] ?? '') === 'admin'
+                ? '../admin/dashboard/dashboard.php'
+                : '../index.php';
+            header('Location: ' . $destination);
         } else {
             $_SESSION['flash_message'] = $result['message'];
             $_SESSION['flash_type'] = 'error';

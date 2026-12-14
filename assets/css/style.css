@@ -1,7 +1,17 @@
-/* =========================================
-   BINTA TIME TELL PERFUME
-   COMPLETE LUXURY WEBSITE STYLESHEET
-========================================= */
+/*
+ * AI Contribution: 90%
+ * Independent Contribution: 10%
+ *
+ * AI-assisted sections:
+ * - Generation and organization of the website CSS.
+ * - Implementation of responsive layouts and media queries.
+ * - Styling of navigation, product grids, forms, and animations.
+ * - Debugging layout and mobile responsiveness issues.
+ *
+ * Independently developed:
+ * - Selection of the website's visual direction and branding.
+ * - Review and adjustment of the generated styles.
+ */
 
 /* =========================================
    1. COLOUR PALETTE & DESIGN VARIABLES
@@ -159,9 +169,10 @@ h4 {
     display: flex;
     flex-direction: column;
     font-family: var(--font-heading);
-    font-size: 1.65rem;
-    letter-spacing: 0.05em;
+    font-size: clamp(1.1rem, 2vw, 1.55rem);
+    letter-spacing: 0.035em;
     line-height: 1;
+    white-space: nowrap;
 }
 
 .logo-subtitle {
@@ -203,6 +214,18 @@ h4 {
     letter-spacing: 0.12em;
     text-transform: uppercase;
     transition: color 0.3s ease;
+}
+
+.nav-logout-form {
+    margin: 0;
+}
+
+.nav-logout {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    padding: 0;
 }
 
 .nav-account:hover,
@@ -535,6 +558,57 @@ h4 {
     padding: 4rem 7% 2rem;
 }
 
+.policy-page {
+    color: var(--dark-brown);
+    margin: 0 auto;
+    max-width: 1000px;
+    padding: 5rem 7%;
+}
+
+.policy-page>h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin: 0 0 1rem;
+}
+
+.policy-page>p,
+.policy-page section p,
+.policy-page li {
+    color: #75685e;
+    line-height: 1.8;
+}
+
+.policy-page section {
+    margin-top: 2.5rem;
+}
+
+.policy-page h2 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.policy-fee-table-wrap {
+    overflow-x: auto;
+}
+
+.policy-fee-table {
+    border-collapse: collapse;
+    min-width: 320px;
+    width: 100%;
+}
+
+.policy-fee-table th,
+.policy-fee-table td {
+    border-bottom: 1px solid #e6ddd1;
+    padding: 0.85rem 1rem;
+    text-align: left;
+}
+
+.policy-fee-table th {
+    color: var(--dark-brown);
+}
+
 .footer-content {
     display: grid;
     gap: 3rem;
@@ -754,44 +828,52 @@ h4 {
     }
 }
 
-/* Cinematic dragon-led homepage feature */
-.hero-dragon {
+/* Luxury homepage hero */
+.hero-campaign {
     background-color: var(--dark-brown);
-    background-image: url("../images/dragon-perfume-campaign.png");
-    background-position: center top;
+    background-image:
+        linear-gradient(90deg,
+            rgba(28, 16, 13, 0.88) 0%,
+            rgba(28, 16, 13, 0.72) 30%,
+            rgba(28, 16, 13, 0.2) 58%,
+            rgba(28, 16, 13, 0.08) 100%),
+        url("../images/bintu-evora-moon-campaign.jpg");
+    background-position: center, center 42%;
     background-size: cover;
 }
 
-.hero-dragon::before {
-    background: linear-gradient(90deg,
-            rgba(28, 16, 13, 0.78) 0%,
-            rgba(28, 16, 13, 0.54) 28%,
-            rgba(28, 16, 13, 0.12) 48%,
-            transparent 68%);
+.hero-campaign::before {
+    background: linear-gradient(0deg, rgba(28, 16, 13, 0.16), transparent 42%);
 }
 
-.hero-dragon .hero-content {
+.hero-campaign .hero-content {
     z-index: 2;
     margin-left: clamp(1rem, 2.5vw, 2.25rem);
     max-width: 370px;
     padding: 4rem 1.25rem;
 }
 
-.hero-dragon h1 {
+.hero-campaign h1 {
     font-size: clamp(2.6rem, 4.2vw, 3.8rem);
 }
 
-.hero-dragon .hero-caption {
+.hero-campaign .hero-caption {
     z-index: 2;
 }
 
 /* Shared sign-in and account creation layout */
 .auth-page {
     align-items: center;
-    background:
-        linear-gradient(115deg, rgba(28, 16, 13, 0.88), rgba(28, 16, 13, 0.48)),
-        url("../images/hero-campaign.png.png") center / cover fixed,
-        var(--espresso);
+    background-color: var(--espresso);
+    background-image:
+        linear-gradient(115deg,
+            rgba(28, 16, 13, 0.76),
+            rgba(28, 16, 13, 0.48) 58%,
+            rgba(28, 16, 13, 0.36)),
+        url("../images/bintu-evora-moon-campaign.jpg");
+    background-position: center, center;
+    background-size: cover;
+    background-attachment: fixed;
     display: flex;
     justify-content: center;
     min-height: 100vh;
@@ -846,7 +928,7 @@ h4 {
     text-align: center;
 }
 
-.auth-container > p {
+.auth-container>p {
     color: #75685e;
     font-size: 0.9rem;
     margin: 0.7rem 0 1.2rem;
@@ -859,7 +941,7 @@ h4 {
     margin-top: 1.5rem;
 }
 
-.auth-container form > label:not(.remember-me) {
+.auth-container form>label:not(.remember-me) {
     color: var(--chocolate);
     font-size: 0.69rem;
     font-weight: 600;
@@ -878,6 +960,24 @@ h4 {
     padding: 0.75rem 0.9rem;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
     width: 100%;
+}
+
+.auth-container textarea {
+    background: #fff;
+    border: 1px solid #d8ccbd;
+    border-radius: 2px;
+    color: var(--espresso);
+    min-height: 120px;
+    outline: none;
+    padding: 0.75rem 0.9rem;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    width: 100%;
+}
+
+.auth-container textarea:focus {
+    border-color: var(--caramel);
+    box-shadow: 0 0 0 3px rgba(167, 123, 85, 0.15);
 }
 
 .auth-container input:not([type="checkbox"]):focus {
@@ -915,7 +1015,7 @@ h4 {
     width: 1rem;
 }
 
-.auth-container form > p {
+.auth-container form>p {
     font-size: 0.83rem;
     margin: 0.25rem 0;
     text-align: right;
@@ -975,33 +1075,31 @@ h4 {
 }
 
 @media (max-width: 650px) {
-    .hero-dragon {
+    .hero-campaign {
         align-items: flex-start;
-        background-position: center top;
-        background-repeat: no-repeat;
-        background-size: 100% auto;
-        min-height: 100vh;
+        background-position: center, 35% center;
     }
 
-    .hero-dragon::before {
+    .hero-campaign::before {
         background: linear-gradient(180deg,
-            rgba(28, 16, 13, 0.04) 0%,
-            rgba(28, 16, 13, 0.12) 30vw,
-            rgba(28, 16, 13, 0.82) 53vw,
-            var(--dark-brown) 72vw);
+                rgba(28, 16, 13, 0.16) 0%,
+                rgba(28, 16, 13, 0.44) 42%,
+                rgba(28, 16, 13, 0.92) 100%);
     }
 
-    .hero-dragon .hero-content {
-        margin: 52vw 0 0;
+    .hero-campaign .hero-content {
+        margin: 0;
         max-width: none;
-        padding: 2rem 7% 6rem;
+        padding: 4rem 7% 6rem;
     }
 
-    .hero-dragon h1 {
+    .hero-campaign h1 {
         font-size: clamp(2.4rem, 9.5vw, 3.4rem);
     }
 
     .auth-page {
+        background-attachment: scroll;
+        background-position: center, 60% center;
         padding: 1rem 0.75rem;
     }
 

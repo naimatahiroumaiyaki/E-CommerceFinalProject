@@ -1,9 +1,9 @@
 
 <?php
-$pageTitle = $pageTitle ?? 'Binta Time Tell Perfume | The Art of Fragrance';
+$pageTitle = $pageTitle ?? 'Bintu Évora Fragrances | The Art of Fragrance';
 
 $pageDescription = $pageDescription
-    ?? 'Discover beautiful fragrances at Binta Time Tell Perfume. Explore our perfume collection for retail and wholesale customers.';
+    ?? 'Discover beautiful fragrances at Bintu Évora Fragrances. Explore our perfume collection for retail and wholesale customers.';
 
 $baseUrl = defined('APP_BASE_URL')
     ? rtrim(APP_BASE_URL, '/')

@@ -1,5 +1,6 @@
 # Local credentials and environment files
 /config/db_cred.php
+/config/paystack_cred.php
 /.env
 /.env.*
 !/.env.example
@@ -7,3 +8,6 @@
 # Runtime data
 /logs/*.log
 /uploads/*
+!/uploads/products/
+/uploads/products/*
+!/uploads/products/.htaccess

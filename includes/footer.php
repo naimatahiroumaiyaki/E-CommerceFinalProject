@@ -8,6 +8,7 @@ $homeUrl = $baseUrl . '/index.php';
 $catalogueUrl = $baseUrl . '/views/products/catalogue.php';
 $loginUrl = $baseUrl . '/views/auth/login.php';
 $registerUrl = $baseUrl . '/views/auth/register.php';
+$policyUrl = $baseUrl . '/views/policies/store_policy.php';
 ?>
 
 <footer class="site-footer">
@@ -19,8 +20,8 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
 
             <a href="<?= htmlspecialchars($homeUrl, ENT_QUOTES, 'UTF-8'); ?>"
                class="site-logo">
-                BINTA
-                <span class="logo-subtitle">TIME TELL PERFUME</span>
+                BINTU ÉVORA
+                <span class="logo-subtitle">FRAGRANCES</span>
             </a>
 
             <p>
@@ -31,6 +32,18 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
             <p class="footer-tagline">
                 THE ART OF FRAGRANCE.
             </p>
+
+            <h3>Visit or contact us</h3>
+            <a href="https://maps.google.com/?q=Nima+Market,+Accra,+Ghana"
+               target="_blank" rel="noopener noreferrer">
+                Nima Market, Accra, Ghana
+            </a>
+            <a href="mailto:<?= htmlspecialchars(APP_SUPPORT_EMAIL, ENT_QUOTES, 'UTF-8'); ?>">
+                <?= htmlspecialchars(APP_SUPPORT_EMAIL, ENT_QUOTES, 'UTF-8'); ?>
+            </a>
+            <a href="tel:<?= htmlspecialchars(preg_replace('/\s+/', '', APP_SUPPORT_PHONE), ENT_QUOTES, 'UTF-8'); ?>">
+                <?= htmlspecialchars(APP_SUPPORT_PHONE, ENT_QUOTES, 'UTF-8'); ?>
+            </a>
 
         </div>
 
@@ -55,6 +68,10 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
                 Wholesale
             </a>
 
+            <a href="<?= htmlspecialchars($policyUrl, ENT_QUOTES, 'UTF-8'); ?>">
+                Delivery, Pickup & Returns
+            </a>
+
         </div>
 
         <!-- Customer Account -->
@@ -62,13 +79,27 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
 
             <h3>My Account</h3>
 
-            <a href="<?= htmlspecialchars($loginUrl, ENT_QUOTES, 'UTF-8'); ?>">
-                Sign In
-            </a>
+            <?php if (!empty($_SESSION['user_id'])): ?>
+                <a href="<?= htmlspecialchars($baseUrl . '/views/account/profile.php', ENT_QUOTES, 'UTF-8'); ?>">
+                    My Profile
+                </a>
 
-            <a href="<?= htmlspecialchars($registerUrl, ENT_QUOTES, 'UTF-8'); ?>">
-                Create Account
-            </a>
+                <a href="<?= htmlspecialchars($baseUrl . '/views/orders/order_history.php', ENT_QUOTES, 'UTF-8'); ?>">
+                    My Orders
+                </a>
+
+                <a href="<?= htmlspecialchars($baseUrl . '/views/reviews/submit_review.php', ENT_QUOTES, 'UTF-8'); ?>">
+                    Write a Review
+                </a>
+            <?php else: ?>
+                <a href="<?= htmlspecialchars($loginUrl, ENT_QUOTES, 'UTF-8'); ?>">
+                    Sign In
+                </a>
+
+                <a href="<?= htmlspecialchars($registerUrl, ENT_QUOTES, 'UTF-8'); ?>">
+                    Create Account
+                </a>
+            <?php endif; ?>
 
             <a href="<?= htmlspecialchars($catalogueUrl, ENT_QUOTES, 'UTF-8'); ?>">
                 Shop Fragrances
@@ -81,7 +112,7 @@ $registerUrl = $baseUrl . '/views/auth/register.php';
     <div class="footer-bottom">
 
         <p>
-            &copy; <?= date('Y'); ?> Binta Time Tell Perfume.
+            &copy; <?= date('Y'); ?> Bintu Évora Fragrances.
             All rights reserved.
         </p>
 

@@ -4,9 +4,9 @@
 require_once __DIR__ . '/config/app.php';
 
 // Homepage information
-$pageTitle = 'Binta Time Tell Perfume | The Art of Fragrance';
+$pageTitle = 'Bintu Évora Fragrances | The Art of Fragrance';
 
-$pageDescription = 'Discover beautiful fragrances at Binta Time Tell Perfume.';
+$pageDescription = 'Discover beautiful fragrances at Bintu Évora Fragrances.';
 
 // Load shared website header
 require_once __DIR__ . '/includes/header.php';

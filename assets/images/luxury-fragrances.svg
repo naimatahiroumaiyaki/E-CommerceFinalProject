@@ -28,7 +28,7 @@
     <path d="M247 357c0-12 8-20 19-20h13v260c0 16-8 27-19 27-10 0-13-10-13-27Z" fill="#fff" opacity=".48"/>
     <rect x="247" y="419" width="146" height="119" rx="3" fill="#4c374b" stroke="#e7d19c" stroke-width="4"/>
     <path d="M263 436h114M263 522h114" stroke="#dfc48d" stroke-width="2"/>
-    <text x="320" y="474" fill="#f4e5c4" font-family="Georgia,serif" font-size="24" letter-spacing="4" text-anchor="middle">BINTA</text>
+    <text x="320" y="474" fill="#f4e5c4" font-family="Georgia,serif" font-size="17" letter-spacing="1.5" text-anchor="middle">BINTU ÉVORA</text>
     <text x="320" y="503" fill="#f4e5c4" font-family="Arial,sans-serif" font-size="9" letter-spacing="2.2" text-anchor="middle">NO. 01 · EXTRAIT</text>
   </g>
 </svg>

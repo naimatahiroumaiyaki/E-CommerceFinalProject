@@ -6,6 +6,10 @@ class Logger
     private static function writeLog($file, $level, $event, $context = [])
     {
         $logDirectory = dirname(__DIR__) . '/logs';
+        $requestPath = parse_url(
+            $_SERVER['REQUEST_URI'] ?? '',
+            PHP_URL_PATH
+        );
 
         if (!is_dir($logDirectory)) {
             error_log("Logging directory does not exist.");
@@ -30,7 +34,7 @@ class Logger
             'user_id' => $_SESSION['user_id'] ?? null,
             'ip_address' => $_SERVER['REMOTE_ADDR'] ?? 'unknown',
             'method' => $_SERVER['REQUEST_METHOD'] ?? 'unknown',
-            'request' => $_SERVER['REQUEST_URI'] ?? 'unknown',
+            'request' => is_string($requestPath) ? $requestPath : 'unknown',
             'context' => $context
         ];
 

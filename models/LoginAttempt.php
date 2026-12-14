@@ -1,4 +1,18 @@
 
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with login attempt tracking and rate-limiting logic.
+ * - Guidance on SHA-256 email hashing and prepared SQL statements.
+ * - Debugging failed login detection and time-window validation.
+ *
+ * Independently developed:
+ * - Integration with the authentication system.
+ * - Configuration of login attempt limits.
+ * - Database connection and class implementation.
+ */
 <?php
 
 require_once __DIR__ . '/../config/database.php';
